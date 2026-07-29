@@ -1,0 +1,31 @@
+# ── Core ──────────────────────────────────────────────
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+openai==1.51.0
+python-dotenv==1.0.1
+
+# ── Voice (TTS) ───────────────────────────────────────
+edge-tts==6.1.12
+pygame==2.6.1
+
+# ── HUD ───────────────────────────────────────────────
+PyQt5==5.15.11
+
+# ── Memory ────────────────────────────────────────────
+chromadb==0.5.3
+
+# ── Skills ────────────────────────────────────────────
+requests==2.32.3
+psutil==6.0.0
+pyautogui==0.9.54
+groq==1.2.0
+PyPDF2==3.0.1
+pywin32==306
+
+# ── Optional: Spotify ─────────────────────────────────
+# spotipy requires a Spotify Developer account (free)
+# Set credentials in .env file
+
+# ── Optional: face recognition (elite tier) ───────────
+# pip install face_recognition opencv-python
+# (requires cmake + dlib — heavier install)
